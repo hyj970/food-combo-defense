@@ -8,8 +8,9 @@ logic, texture and temperature - not just naming the foods.
 
 import os
 
-# The defense: Hot Cheetos on vanilla ice cream. Cold cream tames the heat,
-# crunch saves the melt, chili-salt makes the vanilla taste spicy on purpose.
+# The defense: Hot Cheetos on vanilla ice cream. The cold cream cools the
+# heat, the crunch saves the melt, and the chili-salt makes the vanilla
+# taste spicy on purpose.
 ENTRY = (
     "Hot Cheetos on vanilla ice cream isn't a dare, it's engineering: "
     "cold cream tames the heat, crunch saves the melt, and the chili-salt "
